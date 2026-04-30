@@ -6,7 +6,7 @@ void main() {
   runApp(const CocktailApp());
 }
 
-// ─── Theme & Colors ────────────────────────────────────────────────────────────
+// ─── Theme & Colors ────────────────────────────────────────────────────=────────
 
 class AppColors {
   static const gradientStart = Color(0xFFFF4500);
