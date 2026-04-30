@@ -2,9 +2,9 @@
 
 ## 🚀 Overview
 
-This project is a Flutter-based mobile application developed as part of the Android Development Framework assignment. It demonstrates the use of local data storage using Hive and basic UI implementation.
+This project is a Flutter-based mobile application that demonstrates cocktail browsing and details using a clean UI and API integration.
 
-The app allows users to store, retrieve, and manage data efficiently using a lightweight NoSQL database.
+Users can explore cocktails, search by name, and view detailed ingredients and preparation steps.
 
 ---
 
@@ -12,35 +12,43 @@ The app allows users to store, retrieve, and manage data efficiently using a lig
 
 * Flutter
 * Dart
-* Hive (Local Database)
-* Hive Generator (Code Generation)
+* REST API (Cocktail DB)
+* HTTP package
 
 ---
 
 ## ✨ Features
 
-* Add and store user data locally
-* Retrieve stored data instantly
-* Lightweight and fast performance using Hive
-* Simple and clean UI
+* Browse cocktails (A–Z menu)
+* Search functionality
+* Detailed cocktail view (ingredients + instructions)
+* Clean and modern UI
 
 ---
 
 ## 📸 Screenshots
 
-### 🟢 User Input Screen
+### 🏠 Home Screen
 
-This screen allows users to enter and save their data.
+Search and discover cocktails easily.
 
-<img src="assets/images/input_screen.png" width="300">
+<img src="assets/images/home_screen.png" width="300">
 
 ---
 
-### 🔵 Stored Data View
+### 📋 Menu Screen
 
-Displays the list of stored users retrieved from Hive database.
+Browse cocktails alphabetically with categorized listings.
 
-<img src="assets/images/output_screen.png" width="300">
+<img src="assets/images/menu_screen.png" width="300">
+
+---
+
+### 🍸 Cocktail Details Screen
+
+View ingredients, measurements, and preparation instructions.
+
+<img src="assets/images/details_screen.png" width="300">
 
 ---
 
@@ -48,39 +56,39 @@ Displays the list of stored users retrieved from Hive database.
 
 1. Clone the repository:
 
-   ```bash
-   git clone https://github.com/meetchhugani81/Android-development-framework--ALA-2.git
-   ```
+```bash
+git clone https://github.com/meetchhugani81/Android-development-framework--ALA-2.git
+```
 
 2. Navigate to project folder:
 
-   ```bash
-   cd Android-development-framework--ALA-2
-   ```
+```bash
+cd Android-development-framework--ALA-2
+```
 
 3. Install dependencies:
 
-   ```bash
-   flutter pub get
-   ```
+```bash
+flutter pub get
+```
 
 4. Run the app:
 
-   ```bash
-   flutter run
-   ```
+```bash
+flutter run
+```
 
 ---
 
 ## 📚 What I Learned
 
-* Implementing local storage using Hive
-* Using code generation with build_runner
-* Managing Flutter project structure
-* Debugging common Flutter errors
+* API integration in Flutter using HTTP
+* UI design and layout structuring
+* Handling dynamic data
+* Debugging and fixing asset issues (yes, those…)
 
 ---
 
 ## 📌 Conclusion
 
-This project demonstrates a basic but effective implementation of local data persistence in Flutter using Hive, making it suitable for small-scale applications requiring fast and efficient storage.
+This project demonstrates a practical implementation of a Flutter application with API integration and a structured UI, suitable for learning real-world app development basics.
